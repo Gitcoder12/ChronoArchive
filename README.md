@@ -1,5 +1,29 @@
 # ChronoArchive
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Overview](#overview) | Chapter |
+| 02 · [Core Features](#core-features) | Chapter |
+| 03 · [System Modules](#system-modules) | Chapter |
+| 04 · [1. Country Explorer](#1-country-explorer) | Section |
+| 05 · [2. Artifact Mapping](#2-artifact-mapping) | Section |
+| 06 · [3. Knowledge Integration](#3-knowledge-integration) | Section |
+| 07 · [4. Chronological Timeline](#4-chronological-timeline) | Section |
+| 08 · [5. Gap Detection](#5-gap-detection) | Section |
+| 09 · [Example](#example) | Chapter |
+| 10 · [Tech Stack](#tech-stack) | Chapter |
+| 11 · [Future Enhancements](#future-enhancements) | Chapter |
+| 12 · [Research Potential](#research-potential) | Chapter |
+| 13 · [Installation](#installation) | Chapter |
+| 14 · [Author](#author) | Chapter |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 ChronoArchive is a global platform that organizes cultural heritage into structured timelines, integrating museums, libraries, artifacts, and historical records while identifying gaps in documented history.
 
 ---
@@ -146,8 +170,3 @@ This section supplements the maintainer-authored README above. The original text
 - Exploring Egypt's historical timeline
 - Identifying under-documented periods in a regional archive
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
